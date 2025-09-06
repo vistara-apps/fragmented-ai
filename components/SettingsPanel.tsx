@@ -1,6 +1,6 @@
 'use client'
 
-import { X, Toggle, Bell, Palette, Globe, Shield, Download } from 'lucide-react'
+import { X, ToggleLeft, Bell, Palette, Globe, Shield, Download } from 'lucide-react'
 import { useState } from 'react'
 
 interface SettingsPanelProps {

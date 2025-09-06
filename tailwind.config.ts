@@ -73,6 +73,9 @@ const config: Config = {
           5: "var(--chart-5)",
         },
       },
+      backgroundImage: {
+        'cyber-gradient': 'linear-gradient(135deg, #0f0f23 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%)',
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
